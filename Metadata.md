@@ -12,4 +12,5 @@ The Caffeinated SEO package comes with the means to manage and generate all of y
 - `Meta::getKeywords()`
 - `Meta::getMiscellaneous()`
 - `Meta::getCanonical()`
+- `Meta::reset()`
 - `Meta::generate()`
