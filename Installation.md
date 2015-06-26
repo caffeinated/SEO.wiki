@@ -1,23 +1,37 @@
-Installation
-============
-Begin by installing the package through Composer. Simply add the following to your `composer.json` **require** config array, and run `composer update`:
+Begin by installing the package through Composer. Depending on what version of Laravel you are using (5.0 or 5.1), you'll want to pull in the `~1.0` or `~2.0` release, respectively:
 
+#### Laravel 5.0.x
 ```
-"caffeinated/seo": "~1.0@dev"
+composer require caffeinated/seo=~1.0
 ```
 
-Once this operation is complete, simply add both the service provider and facade classes to your project's `config/app.php` file.
+#### Laravel 5.1.x
+```
+composer require caffeinated/seo=~2.0
+```
 
-## Service Provider
+Once this operation is complete, simply add both the service provider and facade classes to your project's `config/app.php` file:
 
+#### Laravel 5.0.x
+##### Service Provider
 ```php
-'Caffeinated\SEO\SEOServiceProvider'
+'Caffeinated\SEO\SEOServiceProvider',
 ```
 
-## Facade
-
+##### Facade
 ```php
-'Meta' => 'Caffeinated\SEO\Facades\Metadata'
+'Meta' => 'Caffeinated\SEO\Facades\Metadata',
+```
+
+#### Laravel 5.1.x
+##### Service Provider
+```php
+Caffeinated\SEO\SEOServiceProvider::class,
+```
+
+##### Facade
+```php
+'Meta' => Caffeinated\SEO\Facades\Metadata::class,
 ```
 
 And that's it! With your coffee in reach, start building up your SEO!
